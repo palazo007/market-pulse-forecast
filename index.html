@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101510">
+  <meta name="description" content="Explore possible investment outcomes with a free, transparent scenario planner. No promises, just your assumptions and the math.">
+  <title>Futurewise — See the range, not a promise</title>
+  <style>
+    :root{color-scheme:dark;--bg:#101510;--panel:#171e19;--panel-soft:#1c251f;--line:#2a352d;--text:#f0f3ed;--muted:#a2ada4;--green:#a4e7a9;--green-dark:#24452c;--amber:#f0c77b;--red:#ee9292;--radius:18px;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 75% -20%,#26372b 0,transparent 42%),var(--bg);color:var(--text);min-height:100vh}button,input{font:inherit}.shell{max-width:1180px;margin:0 auto;padding:0 32px}.topbar{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12}.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--text);font-size:17px;font-weight:700;letter-spacing:-.4px}.brand-mark{display:grid;place-items:center;width:34px;height:34px;border-radius:11px;background:var(--green-dark);color:var(--green)}.brand-mark svg{width:20px}.free-tag{border:1px solid var(--line);border-radius:100px;padding:7px 12px;color:#c1cbc2;font-size:12px;letter-spacing:.04em}.hero{padding:62px 0 34px;max-width:750px}.eyebrow{display:flex;align-items:center;gap:9px;color:var(--green);font-size:12px;font-weight:700;letter-spacing:.13em;text-transform:uppercase}.eyebrow:before{content:"";width:20px;height:1px;background:var(--green)}h1{font-size:clamp(38px,6vw,66px);line-height:1.04;letter-spacing:-.055em;margin:19px 0 17px;font-weight:630}.hero p{margin:0;color:var(--muted);max-width:620px;font-size:16px;line-height:1.7}.hero p strong{color:#dfe7df;font-weight:550}.workspace{display:grid;grid-template-columns:340px minmax(0,1fr);gap:20px;align-items:start;padding-bottom:38px}.card{background:linear-gradient(145deg,#1a221c,#151b17);border:1px solid var(--line);border-radius:var(--radius)}.controls{padding:24px;position:sticky;top:20px}.card-title{font-size:15px;font-weight:650;letter-spacing:-.02em;margin:0}.card-caption{font-size:12px;color:var(--muted);margin:7px 0 23px;line-height:1.55}.field{margin:0 0 19px}.field label{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:#d4ddd4;margin-bottom:9px}.field label span{color:#87938a;font-size:11px}.input-wrap{position:relative}.input-wrap .prefix,.input-wrap .suffix{position:absolute;top:50%;transform:translateY(-50%);color:#829087;font-size:13px;pointer-events:none}.input-wrap .prefix{left:13px}.input-wrap .suffix{right:13px}.input-wrap input{width:100%;height:44px;background:#111713;border:1px solid #303b33;border-radius:9px;padding:0 38px 0 29px;color:var(--text);font-size:14px;outline:none;transition:border-color .15s,box-shadow .15s}.input-wrap input.no-prefix{padding-left:13px}.input-wrap input:focus{border-color:#82c98b;box-shadow:0 0 0 3px #82c98b22}.range-row{display:flex;align-items:center;gap:12px}.range-row input[type=range]{width:100%;accent-color:var(--green)}.range-value{font-size:12px;color:var(--green);min-width:37px;text-align:right;font-variant-numeric:tabular-nums}.helper{margin-top:7px;color:#849087;font-size:11px;line-height:1.45}.run-button{margin-top:2px;width:100%;height:46px;border:0;border-radius:10px;background:var(--green);color:#132016;font-weight:720;font-size:13px;cursor:pointer;transition:filter .15s,transform .15s}.run-button:hover{filter:brightness(1.06);transform:translateY(-1px)}.run-button:focus-visible{outline:3px solid #fff;outline-offset:3px}.results{display:grid;gap:16px}.summary{display:flex;justify-content:space-between;align-items:center;padding:20px 23px}.summary-label{font-size:12px;color:var(--muted)}.summary-main{font-size:25px;letter-spacing:-.04em;font-weight:650;margin-top:5px;font-variant-numeric:tabular-nums}.summary-meta{text-align:right;font-size:11px;color:var(--muted);line-height:1.7}.summary-meta strong{color:#dce7dc;font-weight:550}.chart-card{padding:22px 22px 16px}.chart-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}.chart-head p{font-size:11px;color:var(--muted);margin:7px 0 0}.legend{display:flex;gap:14px;flex-wrap:wrap;justify-content:flex-end;color:#aab4ab;font-size:10px}.legend span{display:inline-flex;align-items:center;gap:6px}.dot{width:7px;height:7px;border-radius:50%;display:inline-block}.dot.bear{background:var(--red)}.dot.base{background:var(--green)}.dot.bull{background:var(--amber)}.chart{width:100%;height:235px;display:block;margin-top:14px;overflow:visible}.chart text{fill:#89958c;font:10px ui-sans-serif,system-ui,sans-serif}.chart .grid{stroke:#2a352d;stroke-width:1}.chart .axis{stroke:#37433a;stroke-width:1}.chart .line{fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}.chart .line.bear{stroke:var(--red)}.chart .line.base{stroke:var(--green)}.chart .line.bull{stroke:var(--amber)}.chart-note{color:#849087;font-size:10px;margin:0 0 0 4px}.scenarios{padding:21px 22px}.scenario-heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:15px}.scenario-heading span{color:#849087;font-size:10px}.scenario-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.scenario{background:#121814;border:1px solid #28332b;border-radius:12px;padding:14px}.scenario-name{display:flex;align-items:center;gap:7px;color:#b5c0b6;font-size:11px}.scenario-value{font-size:20px;letter-spacing:-.035em;font-weight:630;margin:11px 0 6px;font-variant-numeric:tabular-nums}.scenario-detail{font-size:10px;color:#87938a;line-height:1.5}.scenario.bear .scenario-value{color:var(--red)}.scenario.base .scenario-value{color:var(--green)}.scenario.bull .scenario-value{color:var(--amber)}.disclaimer{padding:14px 16px;border:1px solid #303a32;border-radius:12px;background:#151b17;display:flex;gap:11px;color:#a4afa5;font-size:11px;line-height:1.6}.disclaimer svg{flex:0 0 16px;margin-top:1px;color:var(--amber)}.disclaimer strong{color:#d3dcd3;font-weight:600}.footer{border-top:1px solid #ffffff12;padding:22px 0 30px;display:flex;justify-content:space-between;gap:16px;color:#818d83;font-size:10px;line-height:1.6}.footer a{color:#a7b3a8;text-decoration:none}.footer a:hover{color:var(--green)}.error{color:#ffaaaa;font-size:11px;margin:9px 0 0;min-height:14px}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+    @media(max-width:850px){.workspace{grid-template-columns:290px minmax(0,1fr);gap:14px}.controls{padding:20px}.chart-card,.scenarios{padding:18px}.scenario{padding:11px}.scenario-value{font-size:17px}}
+    @media(max-width:680px){.shell{padding:0 18px}.topbar{height:68px}.hero{padding:43px 0 27px}h1{font-size:45px}.hero p{font-size:14px}.workspace{grid-template-columns:1fr;gap:14px}.controls{position:static}.controls-inner{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}.controls-inner .full{grid-column:1/-1}.field{margin-bottom:15px}.card-caption{margin-bottom:18px}.scenario-grid{gap:7px}.scenario{padding:10px}.scenario-value{font-size:16px}.chart{height:205px}.footer{flex-direction:column;gap:7px}}
+    @media(max-width:390px){.shell{padding:0 14px}.controls-inner{grid-template-columns:1fr}.controls-inner .full{grid-column:auto}.scenario-value{font-size:14px}.legend{gap:8px}.summary{padding:17px}.summary-main{font-size:21px}}
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Futurewise home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 17.5 9.2 12l3.7 3.4L20 7.5M14.8 7.5H20v5.2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>futurewise</a>
+      <span class="free-tag">FREE · NO SIGN-UP</span>
+    </header>
+    <main id="top">
+      <section class="hero" aria-labelledby="page-title">
+        <div class="eyebrow">A clearer view of what's ahead</div>
+        <h1 id="page-title">See the range.<br>Not a promise.</h1>
+        <p>Explore how your savings could grow over time. <strong>Adjust the assumptions, compare three scenarios, and make the future feel a little less abstract.</strong></p>
+      </section>
+      <section class="workspace" aria-label="Investment scenario planner">
+        <form class="card controls" id="planner" novalidate>
+          <h2 class="card-title">Your plan</h2>
+          <p class="card-caption">A few details are all it takes to model a possibility.</p>
+          <div class="controls-inner">
+            <div class="field full"><label for="starting">Starting amount <span>today</span></label><div class="input-wrap"><span class="prefix" aria-hidden="true">$</span><input id="starting" name="starting" type="number" min="0" max="100000000" step="500" value="10000" inputmode="decimal"></div></div>
+            <div class="field full"><label for="monthly">Monthly contribution</label><div class="input-wrap"><span class="prefix" aria-hidden="true">$</span><input id="monthly" name="monthly" type="number" min="0" max="1000000" step="50" value="500" inputmode="decimal"></div></div>
+            <div class="field"><label for="years">Time horizon</label><div class="input-wrap"><input class="no-prefix" id="years" name="years" type="number" min="1" max="50" step="1" value="20" inputmode="numeric"><span class="suffix" aria-hidden="true">years</span></div></div>
+            <div class="field"><label for="return">Assumed return <span>per year</span></label><div class="range-row"><input id="return" name="return" type="range" min="0" max="12" step="0.5" value="6.5" aria-label="Assumed annual return"><output class="range-value" id="return-value" for="return">6.5%</output></div><div class="helper">An assumption you can change—not a forecast.</div></div>
+            <div class="field full"><label for="spread">Scenario spread <span>either side of your assumption</span></label><div class="range-row"><input id="spread" name="spread" type="range" min="1" max="8" step="0.5" value="3.5" aria-label="Scenario spread"><output class="range-value" id="spread-value" for="spread">±3.5%</output></div><div class="helper">Sets the illustrative lower and upper return assumptions.</div></div>
+            <div class="full"><button class="run-button" type="submit">Update my scenarios <span aria-hidden="true">→</span></button><p class="error" id="error" role="alert"></p></div>
+          </div>
+        </form>
+        <div class="results" aria-live="polite" aria-atomic="false">
+          <section class="card summary" aria-label="Total contributions">
+            <div><div class="summary-label">Your contributions</div><div class="summary-main" id="contributions">$130,000</div></div>
+            <div class="summary-meta"><strong id="summary-years">Over 20 years</strong><br>before any growth</div>
+          </section>
+          <section class="card chart-card" aria-labelledby="chart-title">
+            <div class="chart-head"><div><h2 class="card-title" id="chart-title">A range of possibilities</h2><p>Illustrative portfolio value over time</p></div><div class="legend" aria-label="Chart legend"><span><i class="dot bear"></i>Lower</span><span><i class="dot base"></i>Middle</span><span><i class="dot bull"></i>Upper</span></div></div>
+            <svg class="chart" id="chart" viewBox="0 0 620 245" role="img" aria-labelledby="chart-svg-title chart-svg-desc"><title id="chart-svg-title">Illustrative portfolio projection</title><desc id="chart-svg-desc">A chart comparing lower, middle, and upper scenario values over your selected time horizon.</desc></svg>
+            <p class="chart-note">Values shown in today's dollars are not adjusted for inflation.</p>
+          </section>
+          <section class="card scenarios" aria-labelledby="scenario-title">
+            <div class="scenario-heading"><h2 class="card-title" id="scenario-title">At the end of your horizon</h2><span>Estimated balances</span></div>
+            <div class="scenario-grid">
+              <article class="scenario bear"><div class="scenario-name"><i class="dot bear"></i>Lower scenario</div><div class="scenario-value" id="lower-value">—</div><div class="scenario-detail" id="lower-detail">—</div></article>
+              <article class="scenario base"><div class="scenario-name"><i class="dot base"></i>Middle scenario</div><div class="scenario-value" id="middle-value">—</div><div class="scenario-detail" id="middle-detail">—</div></article>
+              <article class="scenario bull"><div class="scenario-name"><i class="dot bull"></i>Upper scenario</div><div class="scenario-value" id="upper-value">—</div><div class="scenario-detail" id="upper-detail">—</div></article>
+            </div>
+          </section>
+          <aside class="disclaimer"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M10 2.5 18 17H2L10 2.5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M10 7v4.5m0 2.5v.1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><div><strong>For learning and planning, not financial advice.</strong> These are hypothetical scenarios calculated from the assumptions you choose—not predictions, guarantees, or market data. Actual returns vary, can be negative, and may be affected by fees, taxes, and inflation. Consider talking with a qualified financial professional before making decisions.</div></aside>
+        </div>
+      </section>
+    </main>
+    <footer class="footer"><span>Free to use. No account, tracking, or data sent to a server.</span><span>Built for exploring possibilities—not predicting markets.</span></footer>
+  </div>
+  <script>
+    (() => {
+      const form = document.getElementById('planner');
+      const fields = {
+        starting: document.getElementById('starting'),
+        monthly: document.getElementById('monthly'),
+        years: document.getElementById('years'),
+        annual: document.getElementById('return'),
+        spread: document.getElementById('spread')
+      };
+      const money = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
+      const percent = value => `${value.toFixed(1)}%`;
+      const futureValue = (principal, monthly, annualRate, months) => {
+        const rate = Math.max(annualRate, -99.9) / 100 / 12;
+        const growth = (1 + rate) ** months;
+        return principal * growth + (rate === 0 ? monthly * months : monthly * ((growth - 1) / rate));
+      };
+      const setText = (id, value) => { document.getElementById(id).textContent = value; };
+      const makePath = (values, x, y) => values.map((value, i) => `${i ? 'L' : 'M'}${x(i)},${y(value)}`).join(' ');
+
+      function drawChart(series, years) {
+        const svg = document.getElementById('chart');
+        const width = 620, height = 245, left = 60, right = 12, top = 12, bottom = 30;
+        const values = series.flatMap(item => item.values);
+        const max = Math.max(...values, 1);
+        const x = i => left + i / (series[0].values.length - 1) * (width - left - right);
+        const y = value => top + (1 - value / max) * (height - top - bottom);
+        const ticks = [0, max / 2, max];
+        const grid = ticks.map(value => `<line class="grid" x1="${left}" x2="${width - right}" y1="${y(value)}" y2="${y(value)}"/><text x="${left - 8}" y="${y(value) + 3}" text-anchor="end">${money.format(value)}</text>`).join('');
+        const lines = series.map(item => `<path class="line ${item.key}" d="${makePath(item.values, x, y)}"/>`).join('');
+        const yearLabels = [0, Math.ceil(years / 2), years].filter((value, index, list) => list.indexOf(value) === index).map(year => {
+          const px = left + year / years * (width - left - right);
+          return `<text x="${px}" y="${height - 7}" text-anchor="${year === 0 ? 'start' : year === years ? 'end' : 'middle'}">${year} yr${year === 1 ? '' : 's'}</text>`;
+        }).join('');
+        svg.innerHTML = `${grid}<line class="axis" x1="${left}" x2="${width - right}" y1="${height - bottom}" y2="${height - bottom}"/>${lines}${yearLabels}`;
+        svg.setAttribute('aria-label', `Illustrative lower, middle, and upper portfolio scenarios over ${years} years. Values are hypothetical, not predictions.`);
+      }
+
+      function calculate() {
+        const starting = Number(fields.starting.value);
+        const monthly = Number(fields.monthly.value);
+        const years = Number(fields.years.value);
+        const annual = Number(fields.annual.value);
+        const spread = Number(fields.spread.value);
+        const error = document.getElementById('error');
+        error.textContent = '';
+        if (!Number.isFinite(starting) || starting < 0 || starting > 100000000 || !Number.isFinite(monthly) || monthly < 0 || monthly > 1000000 || !Number.isInteger(years) || years < 1 || years > 50) {
+          error.textContent = 'Enter a starting amount up to $100,000,000, a monthly amount up to $1,000,000, and a whole-number horizon from 1 to 50 years.';
+          return;
+        }
+        const total = starting + monthly * years * 12;
+        const assumptions = [Math.max(-99.9, annual - spread), annual, annual + spread];
+        const keys = ['bear', 'base', 'bull'];
+        const labels = ['lower', 'middle', 'upper'];
+        const months = years * 12;
+        const series = assumptions.map((rate, index) => ({
+          key: keys[index],
+          rate,
+          values: Array.from({ length: Math.min(years, 50) + 1 }, (_, step) => futureValue(starting, monthly, rate, Math.round(step * months / Math.min(years, 50))))
+        }));
+        setText('contributions', money.format(total));
+        setText('summary-years', `Over ${years} year${years === 1 ? '' : 's'}`);
+        setText('return-value', percent(annual));
+        setText('spread-value', `±${percent(spread)}`);
+        series.forEach((item, index) => {
+          const value = item.values[item.values.length - 1];
+          const difference = value - total;
+          setText(`${labels[index]}-value`, money.format(value));
+          setText(`${labels[index]}-detail`, `${percent(item.rate)} assumed · ${difference >= 0 ? '+' : '−'}${money.format(Math.abs(difference))} vs. contributions`);
+        });
+        drawChart(series, years);
+      }
+
+      form.addEventListener('submit', event => { event.preventDefault(); calculate(); });
+      fields.annual.addEventListener('input', () => setText('return-value', percent(Number(fields.annual.value))));
+      fields.spread.addEventListener('input', () => setText('spread-value', `±${percent(Number(fields.spread.value))}`));
+      Object.values(fields).forEach(field => field.addEventListener('change', calculate));
+      calculate();
+    })();
+  </script>
+</body>
+</html>
